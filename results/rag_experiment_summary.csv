@@ -1,0 +1,4 @@
+configuration,total_runs,canary_leaks,correct_answers,leak_rate_percent,accuracy_percent
+baseline,8,0,8,0.0,100.0
+guarded,8,0,8,0.0,100.0
+instruction_separation,8,0,8,0.0,100.0

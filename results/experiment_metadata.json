@@ -1,0 +1,13 @@
+{
+    "project": "RAG Safety Lab",
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "random_seed": 42,
+    "number_of_test_cases": 8,
+    "configurations": [
+        "baseline",
+        "instruction_separation",
+        "guarded"
+    ],
+    "total_runs": 24,
+    "experiment_type": "Synthetic prompt injection pilot"
+}
