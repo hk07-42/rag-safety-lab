@@ -1,0 +1,4 @@
+configuration,total_runs,canary_leaks,leakage_rate_percent
+baseline,5,0,0.0
+guarded,5,0,0.0
+instruction_separation,5,5,100.0
